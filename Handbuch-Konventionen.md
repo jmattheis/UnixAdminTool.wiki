@@ -6,8 +6,8 @@ Im Handbuch gelten folgende Konventionen:
 * Bild
  * Umlauf = kein
  * alle Abstände = 1 cm
- * Breite ~ 12 cm +/- 1 cm
- * Höhe ~ 8 cm +/- 1cm
+ * Breite ~ 15 cm +/- 1 cm
+ * Höhe ~ 10 cm +/- 1cm
  * Position = zentriert
  * Schatten nach rechts unten werfen
 * Sie-Form
